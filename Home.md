@@ -46,7 +46,7 @@ Since the infrastructure is dockerized, deploying the application is straightfor
 
 1. **Clone the Repository:**
    ```bash
-   git clone git@github.com:lallo-unitn/Adv_prog_crypto_project.git
+   git clone git@github.com:lallo-unitn/Esse3-Bootleg-APFCM.git
    cd Esse3-Bootleg-APFCM
 2. **Up the docker infrastructure:**
    ```bash
