@@ -33,11 +33,11 @@ Grades assignation operated by the teacher role must be signed.
 To run the application locally, you'll need to have the following software, tools, and dependencies installed:
 
 1. **Docker:**
-   - Version: [Insert Docker Version]
+   - Version: 24.0.7
    - [Docker Installation Guide](https://docs.docker.com/get-docker/)
   
 2. **Docker Compose:**
-   - Version: [Insert Docker Compose Version]
+   - Version: 2.23.1
    - [Docker Compose Installation Guide](https://docs.docker.com/compose/install/)
 
 ### 2.2 Installation and deployment
@@ -56,11 +56,9 @@ This command initializes and starts the Docker containers based on the configura
 
 Once the containers are up and running, you can access the application by navigating to [http://localhost:8080/adv_prog_project_war](http://localhost:8080/adv_prog_project_war) in your web browser.
 
-To stop the application and shut down the containers,
-**Down the docker infrastructure:**
+1. **Down the Docker Infrastructure:**
    ```bash
-    docker-compose down
-
+   docker-compose down
 
 ## 3. Architecture Overview
 
@@ -70,7 +68,7 @@ The tech stack for this project is composed of the following components:
    - PostgreSQL v. 16.1
 
 2. **Application Server:**
-   - WildFly 30
+   - WildFly 30.0.0-Final
 
 3. **Java Development Kit (JDK):**
    - OpenJDK 17
