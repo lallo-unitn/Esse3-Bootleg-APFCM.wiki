@@ -83,6 +83,7 @@ The tech stack for this project is composed of the following components:
 6. **View:**
    - JavaServer Pages (JSP)
 
+
 ## 10. License
 
 ### License Information
