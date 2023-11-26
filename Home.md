@@ -61,6 +61,7 @@ To stop the application and shut down the containers,
    ```bash
     docker-compose down
 
+
 ## 3. Architecture Overview
 
 The tech stack for this project is composed of the following components:
